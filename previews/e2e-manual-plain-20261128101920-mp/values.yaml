@@ -16,9 +16,9 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-1/pull/321
       pr-number: "321"
       created-at: "2026-11-28T13:37:43Z"
-      updated-at: "2026-11-28T13:37:43Z"
+      updated-at: "2026-11-28T13:37:56Z"
       vcs.ref.name: e2e/manual-plain-20261128101920-mp
-      cicd.pipeline.run.url: ""
+      cicd.pipeline.run.url: https://example.invalid/run
   - name: backend-2
     repoURL: https://github.com/badilhq/demo-backend-2.git
     branch: main
