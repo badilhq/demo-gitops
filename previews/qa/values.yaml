@@ -4,8 +4,8 @@ services:
   - name: backend-1
     repoURL: https://github.com/badilhq/demo-backend-1.git
     branch: main
-    commitSha: 85d737d0743be50c77f97dd1d9a51fa320d8ba83
-    imageTag: 85d737d0743be50c77f97dd1d9a51fa320d8ba83
+    commitSha: c1f3c824fd31990653ecbb43558814dc7afbe00b
+    imageTag: c1f3c824fd31990653ecbb43558814dc7afbe00b
     chart:
       path: k8s/
       imageTagParam: app.image.tag
@@ -16,7 +16,7 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-1/pull/322
       pr-number: "322"
       created-at: "2026-11-28T13:40:29Z"
-      updated-at: "2026-11-28T13:40:29Z"
+      updated-at: "2026-11-28T13:40:44Z"
       vcs.ref.name: e2e/webhook-clears-manual-20261128101920-wc
       cicd.pipeline.run.url: ""
   - name: backend-2
