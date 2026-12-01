@@ -31,12 +31,21 @@ services:
   - name: front
     repoURL: https://github.com/badilhq/demo-front.git
     branch: main
-    imageTag: ${ARGOCD_APP_REVISION}
+    commitSha: c39f3c63b05e9aeb333ade18f6220579fd179275
+    imageTag: c39f3c63b05e9aeb333ade18f6220579fd179275
     chart:
       path: k8s/
       imageTagParam: app.image.tag
       hostParam: app.ingress.host
     host: front-qa.127.0.0.1.nip.io
+    metadata:
+      pr-author: amine7536
+      pr-url: https://github.com/badilhq/demo-front/pull/20
+      pr-number: "20"
+      created-at: "2026-12-01T06:31:13Z"
+      updated-at: "2026-12-01T06:31:13Z"
+      vcs.ref.name: e2e/cross-repo-share-20261201041902-crf
+      cicd.pipeline.run.url: ""
   - name: postgres
     repoURL: https://github.com/badilhq/demo-postgres.git
     branch: main
