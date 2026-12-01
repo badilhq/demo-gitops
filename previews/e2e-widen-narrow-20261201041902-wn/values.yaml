@@ -39,17 +39,26 @@ services:
   - name: mono-api
     repoURL: https://github.com/badilhq/demo-monorepo.git
     branch: main
-    imageTag: ${ARGOCD_APP_REVISION}
+    commitSha: 7ec9afb42932dc37e10a4e987fe14c3eddb573cb
+    imageTag: 7ec9afb42932dc37e10a4e987fe14c3eddb573cb
     chart:
       path: api/chart
       imageTagParam: app.image.tag
       hostParam: app.ingress.host
     host: mono-api-e2e-widen-narrow-20261201041902-wn.127.0.0.1.nip.io
+    metadata:
+      pr-author: amine7536
+      pr-url: https://github.com/badilhq/demo-monorepo/pull/64
+      pr-number: "64"
+      created-at: "2026-12-01T06:18:16Z"
+      updated-at: "2026-12-01T06:18:16Z"
+      vcs.ref.name: e2e/widen-narrow-20261201041902-wn
+      cicd.pipeline.run.url: ""
   - name: mono-web
     repoURL: https://github.com/badilhq/demo-monorepo.git
     branch: main
-    commitSha: 711ea03ea0760f1c3e0d1fb9f9259a5ebb0557b0
-    imageTag: 711ea03ea0760f1c3e0d1fb9f9259a5ebb0557b0
+    commitSha: 7ec9afb42932dc37e10a4e987fe14c3eddb573cb
+    imageTag: 7ec9afb42932dc37e10a4e987fe14c3eddb573cb
     chart:
       path: web/chart
       imageTagParam: app.image.tag
@@ -60,7 +69,7 @@ services:
       pr-url: https://github.com/badilhq/demo-monorepo/pull/64
       pr-number: "64"
       created-at: "2026-12-01T06:18:05Z"
-      updated-at: "2026-12-01T06:18:05Z"
+      updated-at: "2026-12-01T06:18:16Z"
       vcs.ref.name: e2e/widen-narrow-20261201041902-wn
       cicd.pipeline.run.url: ""
 dependencies: []
