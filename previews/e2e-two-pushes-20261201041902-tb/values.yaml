@@ -13,8 +13,8 @@ services:
   - name: backend-2
     repoURL: https://github.com/badilhq/demo-backend-2.git
     branch: main
-    commitSha: 4567e545aaa95e18889a43b279fcbf881b7a99b2
-    imageTag: 4567e545aaa95e18889a43b279fcbf881b7a99b2
+    commitSha: 6978e816b7a3634f56c5d552507783a8ad298bc9
+    imageTag: 6978e816b7a3634f56c5d552507783a8ad298bc9
     chart:
       path: k8s/
       imageTagParam: app.image.tag
@@ -25,7 +25,7 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-2/pull/19
       pr-number: "19"
       created-at: "2026-12-01T06:10:57Z"
-      updated-at: "2026-12-01T06:10:57Z"
+      updated-at: "2026-12-01T06:11:13Z"
       vcs.ref.name: e2e/two-pushes-20261201041902-tb
       cicd.pipeline.run.url: ""
   - name: front
