@@ -16,9 +16,9 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-1/pull/599
       pr-number: "599"
       created-at: "2026-12-03T21:23:22Z"
-      updated-at: "2026-12-03T21:23:32Z"
+      updated-at: "2026-12-03T21:23:34Z"
       vcs.ref.name: e2e/manual-skips-holder-20261203201126-x
-      cicd.pipeline.run.url: https://example.invalid/run
+      cicd.pipeline.run.url: ""
   - name: backend-2
     repoURL: https://github.com/badilhq/demo-backend-2.git
     branch: main
