@@ -39,12 +39,21 @@ services:
   - name: mono-api
     repoURL: https://github.com/badilhq/demo-monorepo.git
     branch: main
-    imageTag: ${ARGOCD_APP_REVISION}
+    commitSha: a91d640fe161c75814aebc9a044576f698850a0b
+    imageTag: a91d640fe161c75814aebc9a044576f698850a0b
     chart:
       path: api/chart
       imageTagParam: app.image.tag
       hostParam: app.ingress.host
     host: mono-api-e2e-mono.127.0.0.1.nip.io
+    metadata:
+      pr-author: amine7536
+      pr-url: https://github.com/badilhq/demo-monorepo/pull/84
+      pr-number: "84"
+      created-at: "2026-12-03T22:16:52Z"
+      updated-at: "2026-12-03T22:16:52Z"
+      vcs.ref.name: e2e/holder-per-service-20261203201126-hb
+      cicd.pipeline.run.url: ""
   - name: mono-web
     repoURL: https://github.com/badilhq/demo-monorepo.git
     branch: main
