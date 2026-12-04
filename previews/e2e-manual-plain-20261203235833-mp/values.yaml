@@ -16,9 +16,9 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-1/pull/803
       pr-number: "803"
       created-at: "2026-12-04T03:38:40Z"
-      updated-at: "2026-12-04T03:38:40Z"
+      updated-at: "2026-12-04T03:38:53Z"
       vcs.ref.name: e2e/manual-plain-20261203235833-mp
-      cicd.pipeline.run.url: ""
+      cicd.pipeline.run.url: https://example.invalid/run
   - name: backend-2
     repoURL: https://github.com/badilhq/demo-backend-2.git
     branch: main
