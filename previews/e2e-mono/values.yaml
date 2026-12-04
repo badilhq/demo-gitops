@@ -39,8 +39,8 @@ services:
   - name: mono-api
     repoURL: https://github.com/badilhq/demo-monorepo.git
     branch: main
-    commitSha: e402151d28b025f39eca7fbe3e48896843711fe6
-    imageTag: e402151d28b025f39eca7fbe3e48896843711fe6
+    commitSha: 10c0e0bab1b55a4cf943bfc3783c09017b54847d
+    imageTag: 10c0e0bab1b55a4cf943bfc3783c09017b54847d
     chart:
       path: api/chart
       imageTagParam: app.image.tag
@@ -51,16 +51,25 @@ services:
       pr-url: https://github.com/badilhq/demo-monorepo/pull/92
       pr-number: "92"
       created-at: "2026-12-04T02:28:56Z"
-      updated-at: "2026-12-04T02:28:56Z"
+      updated-at: "2026-12-04T02:29:09Z"
       vcs.ref.name: e2e/holder-per-service-20261203235833-hb
       cicd.pipeline.run.url: ""
   - name: mono-web
     repoURL: https://github.com/badilhq/demo-monorepo.git
     branch: main
-    imageTag: ${ARGOCD_APP_REVISION}
+    commitSha: 10c0e0bab1b55a4cf943bfc3783c09017b54847d
+    imageTag: 10c0e0bab1b55a4cf943bfc3783c09017b54847d
     chart:
       path: web/chart
       imageTagParam: app.image.tag
       hostParam: app.ingress.host
     host: mono-web-e2e-mono.127.0.0.1.nip.io
+    metadata:
+      pr-author: amine7536
+      pr-url: https://github.com/badilhq/demo-monorepo/pull/92
+      pr-number: "92"
+      created-at: "2026-12-04T02:29:09Z"
+      updated-at: "2026-12-04T02:29:09Z"
+      vcs.ref.name: e2e/holder-per-service-20261203235833-hb
+      cicd.pipeline.run.url: ""
 dependencies: []
