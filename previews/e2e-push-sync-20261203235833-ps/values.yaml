@@ -4,8 +4,8 @@ services:
   - name: backend-1
     repoURL: https://github.com/badilhq/demo-backend-1.git
     branch: main
-    commitSha: 076d59227eb7ddf89bfaf52c746a44b896a711a2
-    imageTag: 076d59227eb7ddf89bfaf52c746a44b896a711a2
+    commitSha: 6f9a6fa512f28a212ca16fc8cf177a9d7cf48d3e
+    imageTag: 6f9a6fa512f28a212ca16fc8cf177a9d7cf48d3e
     chart:
       path: k8s/
       imageTagParam: app.image.tag
@@ -16,7 +16,7 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-1/pull/698
       pr-number: "698"
       created-at: "2026-12-04T00:21:19Z"
-      updated-at: "2026-12-04T00:21:19Z"
+      updated-at: "2026-12-04T00:21:44Z"
       vcs.ref.name: e2e/push-sync-20261203235833-ps
       cicd.pipeline.run.url: ""
   - name: backend-2
