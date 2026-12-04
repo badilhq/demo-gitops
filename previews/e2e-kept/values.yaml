@@ -4,21 +4,12 @@ services:
   - name: backend-1
     repoURL: https://github.com/badilhq/demo-backend-1.git
     branch: main
-    commitSha: 51e86a6f0eb0319b7982075921f853b24bb82be5
-    imageTag: 51e86a6f0eb0319b7982075921f853b24bb82be5
+    imageTag: ${ARGOCD_APP_REVISION}
     chart:
       path: k8s/
       imageTagParam: app.image.tag
       hostParam: app.ingress.host
     host: backend-1-e2e-kept.127.0.0.1.nip.io
-    metadata:
-      pr-author: amine7536
-      pr-url: https://github.com/badilhq/demo-backend-1/pull/794
-      pr-number: "794"
-      created-at: "2026-12-04T03:22:12Z"
-      updated-at: "2026-12-02T03:22:15Z"
-      vcs.ref.name: e2e/kept-preview-20261203235833-kept
-      cicd.pipeline.run.url: ""
   - name: backend-2
     repoURL: https://github.com/badilhq/demo-backend-2.git
     branch: main
