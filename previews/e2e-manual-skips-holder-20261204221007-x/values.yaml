@@ -13,12 +13,12 @@ services:
     host: backend-1-e2e-manual-skips-holder-20261204221007-x.127.0.0.1.nip.io
     metadata:
       pr-author: amine7536
-      pr-url: https://github.com/badilhq/demo-backend-1/pull/851
-      pr-number: "851"
+      pr-url: https://github.com/badilhq/demo-backend-1/pull/852
+      pr-number: "852"
       created-at: "2026-12-04T23:21:19Z"
-      updated-at: "2026-12-04T23:21:19Z"
+      updated-at: "2026-12-04T23:21:28Z"
       vcs.ref.name: e2e/manual-skips-holder-20261204221007-x
-      cicd.pipeline.run.url: ""
+      cicd.pipeline.run.url: https://example.invalid/run
   - name: backend-2
     repoURL: https://github.com/badilhq/demo-backend-2.git
     branch: main
