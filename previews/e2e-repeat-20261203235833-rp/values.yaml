@@ -16,7 +16,7 @@ services:
       pr-url: https://github.com/badilhq/demo-backend-1/pull/710
       pr-number: "710"
       created-at: "2026-12-04T00:35:43Z"
-      updated-at: "2026-12-04T00:35:43Z"
+      updated-at: "2026-12-04T00:35:50Z"
       vcs.ref.name: e2e/repeat-20261203235833-rp
       cicd.pipeline.run.url: https://example.invalid/run
   - name: backend-2
